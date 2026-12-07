@@ -25,6 +25,11 @@ and gorilla/websocket").
 - `cosmossdk.io/x/evidence` is the one pin this branch adds: AtomOne `main`
   requires cosmossdk.io's v0.1.1, without #138, so it is replaced by
   atomone-sdk's at the same commit, ee379fe6.
+- `github.com/cometbft/cometbft` is at v0.38.27, ahead of AtomOne `main`'s
+  v0.38.25, for GHSA-xhmq-g59g-c4cv (the weighted-median bug in BFT time
+  that lets less than a third of the voting power halt the chain). The
+  release is state breaking, so on a live network it needs a coordinated
+  upgrade; drop this bump once `main` takes it.
 - `github.com/allinbits/vaas` is replaced by giunatale/vaas at the `pre-mvp`
   integration branch (every open VAAS pull request merged in release order)
   until VAAS tags a release. To move it:
