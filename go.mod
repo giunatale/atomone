@@ -297,4 +297,4 @@ replace (
 
 replace cosmossdk.io/x/evidence => github.com/atomone-hub/cosmos-sdk/x/evidence v0.1.2-0.20261113143351-ee379fe63faa
 
-replace github.com/allinbits/vaas => github.com/giunatale/vaas v0.0.0-20261113222544-fa8d1585828e
+replace github.com/allinbits/vaas => github.com/giunatale/vaas v0.0.0-20261207100946-9567fa43a2d7
